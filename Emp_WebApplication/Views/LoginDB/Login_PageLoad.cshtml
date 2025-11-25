@@ -1,0 +1,25 @@
+﻿@model Emp_WebApplication.Models.EmpCls
+
+<form asp-action="Login_ButtonClick" class="form-horizontal">
+    <div class="form-group">
+        <label class="control-label">Employee ID:</label>
+        <input asp-for="Id" id="txtbx1" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label class="control-label">Employee Name:</label>
+        <input asp-for="Name" id="txtbx2" class="form-control" />
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Login" />
+    </div>
+</form>
+@{
+    if (@TempData["msg"] != null)
+    {
+        <script>
+            alert('@TempData["msg"]');
+            document.getElementById("txtbx1").value="";
+            document.getElementById("txtbx2").value="";
+        </script>
+    }
+}

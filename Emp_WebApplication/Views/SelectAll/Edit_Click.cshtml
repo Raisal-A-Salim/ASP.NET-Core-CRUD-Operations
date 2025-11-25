@@ -1,0 +1,23 @@
+﻿@model Emp_WebApplication.Models.EmpCls
+@using (Html.BeginForm("Edit_ClickN", "SelectAll", new { id = Model.Id }, FormMethod.Post))
+{
+    @Html.HiddenFor(m=>m.Id)
+    <div>
+        <label>Name:</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div>
+        <label>Address:</label>
+        <input asp-for="Address" class="form-control" />
+    </div>
+    <div>
+        <label>Address:</label>
+        <input asp-for="Salary" class="form-control" />
+    </div>
+    <div>
+        <input type="submit" value="Update" />
+    </div>
+}
+<div>
+    @Html.ActionLink("Back To List","Select_PageLoad","SelectAll")
+</div>

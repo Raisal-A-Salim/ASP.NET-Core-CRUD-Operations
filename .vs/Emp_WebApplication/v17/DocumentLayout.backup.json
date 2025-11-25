@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\core\\Emp_WebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\views\\selectall\\details_click.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\views\\selectall\\details_click.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\controllers\\profiledbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\controllers\\profiledbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\views\\selectall\\select_pageload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\views\\selectall\\select_pageload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\views\\selectall\\edit_click.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\views\\selectall\\edit_click.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\controllers\\selectallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\controllers\\selectallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|e:\\core\\emp_webapplication\\emp_webapplication\\controllers\\insertdbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F83352-005A-4A9E-9377-8BD78889B887}|Emp_WebApplication\\Emp_WebApplication.csproj|solutionrelative:emp_webapplication\\controllers\\insertdbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit_Click.cshtml",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Edit_Click.cshtml",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Views\\SelectAll\\Edit_Click.cshtml",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Edit_Click.cshtml",
+              "RelativeToolTip": "Emp_WebApplication\\Views\\SelectAll\\Edit_Click.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T06:39:21.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details_Click.cshtml",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Details_Click.cshtml",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Views\\SelectAll\\Details_Click.cshtml",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Details_Click.cshtml",
+              "RelativeToolTip": "Emp_WebApplication\\Views\\SelectAll\\Details_Click.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T06:16:25.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileDBController.cs",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\ProfileDBController.cs",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Controllers\\ProfileDBController.cs",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\ProfileDBController.cs",
+              "RelativeToolTip": "Emp_WebApplication\\Controllers\\ProfileDBController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:22:20.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Select_PageLoad.cshtml",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Select_PageLoad.cshtml",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Views\\SelectAll\\Select_PageLoad.cshtml",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Views\\SelectAll\\Select_PageLoad.cshtml",
+              "RelativeToolTip": "Emp_WebApplication\\Views\\SelectAll\\Select_PageLoad.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:42:34.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Program.cs",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Program.cs",
+              "RelativeToolTip": "Emp_WebApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:37:20.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SelectAllController.cs",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\SelectAllController.cs",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Controllers\\SelectAllController.cs",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\SelectAllController.cs",
+              "RelativeToolTip": "Emp_WebApplication\\Controllers\\SelectAllController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwEIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:33:39.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InsertDBController.cs",
+              "DocumentMoniker": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\InsertDBController.cs",
+              "RelativeDocumentMoniker": "Emp_WebApplication\\Controllers\\InsertDBController.cs",
+              "ToolTip": "E:\\core\\Emp_WebApplication\\Emp_WebApplication\\Controllers\\InsertDBController.cs",
+              "RelativeToolTip": "Emp_WebApplication\\Controllers\\InsertDBController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:24:38.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

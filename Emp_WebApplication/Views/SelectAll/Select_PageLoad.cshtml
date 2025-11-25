@@ -1,0 +1,44 @@
+﻿@model IEnumerable<Emp_WebApplication.Models.EmpCls>
+<div>
+    @Html.ActionLink("Insert New","Insert_PageLoad","InsertDB")
+</div>
+<h1>All Employees</h1>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Salary</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var emp in Model)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.Name</td>
+                <td>@emp.Address</td>
+                <td>@emp.Salary</td>
+                <td>
+                    @using (Html.BeginForm("Delete_Click", "SelectAll", new { id = emp.Id }, FormMethod.Post))
+                    {
+                        <button type="submit">Delete</button>
+                    }
+                </td>
+                <td>
+                    @using (Html.BeginForm("Edit_Click", "SelectAll", new { id = emp.Id }, FormMethod.Post))
+                    {
+                        <button type="submit">Edit</button>
+                    }
+                </td>
+                <td>
+                    @using (Html.BeginForm("Details_Click", "SelectAll", new { id = emp.Id }, FormMethod.Post))
+                    {
+                        <button type="submit">Details</button>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
